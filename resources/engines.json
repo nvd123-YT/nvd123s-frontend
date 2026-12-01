@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "engines": [
+    {
+      "id": "retroarch",
+      "name": "RetroArch / Libretro",
+      "executable": "retroarch",
+      "systems": ["atari2600", "atari7800", "lynx", "nes", "fds", "snes", "gb", "gbc", "gba", "n64", "master-system", "game-gear", "genesis", "sega32x", "saturn", "dreamcast", "neogeo", "arcade"],
+      "arguments": ["{game}"],
+      "status": "planned",
+      "license": "GPL-3.0-or-later",
+      "notes": "The frontend's in-process Libretro host and per-system core selection are the next integration milestone. This entry reserves the backend slot; it is not yet a working bundled core runtime."
+    },
+    {
+      "id": "dolphin",
+      "name": "Dolphin",
+      "executable": "dolphin-emu",
+      "systems": ["gamecube", "wii"],
+      "arguments": ["-e", "{game}"],
+      "status": "ready",
+      "license": "GPL-2.0-or-later",
+      "notes": "Standalone process adapter. Bundle the matching platform build in emulators/dolphin or locate an installed executable."
+    },
+    {
+      "id": "azahar",
+      "name": "Azahar",
+      "executable": "azahar",
+      "systems": ["3ds"],
+      "arguments": ["{game}"],
+      "status": "ready",
+      "license": "GPL-2.0-or-later",
+      "notes": "Standalone process adapter. Launch arguments and packaged binaries must be verified against the selected Azahar release."
+    },
+    {
+      "id": "pcsx2",
+      "name": "PCSX2",
+      "executable": "pcsx2",
+      "systems": ["ps2"],
+      "arguments": ["{game}"],
+      "status": "ready",
+      "license": "GPL-3.0-or-later",
+      "notes": "Standalone process adapter. Bundle the matching platform build in emulators/pcsx2 or locate an installed executable."
+    },
+    {
+      "id": "ppsspp",
+      "name": "PPSSPP",
+      "executable": "PPSSPP",
+      "systems": ["psp"],
+      "arguments": ["{game}"],
+      "status": "ready",
+      "license": "GPL-2.0-or-later",
+      "notes": "Standalone process adapter. Bundle the matching platform build in emulators/ppsspp or locate an installed executable."
+    },
+    {
+      "id": "rpcs3",
+      "name": "RPCS3",
+      "executable": "rpcs3",
+      "systems": ["ps3"],
+      "arguments": ["{game}"],
+      "status": "planned",
+      "license": "GPL-2.0-or-later",
+      "notes": "The engine slot is reserved. PS3 game installation and launch semantics need a dedicated adapter rather than a generic file-open command."
+    },
+    {
+      "id": "eden",
+      "name": "Nintendo Switch Emulator (Eden backend slot)",
+      "executable": "eden",
+      "systems": ["switch"],
+      "arguments": ["{game}"],
+      "status": "planned",
+      "license": "GPL-3.0-or-later",
+      "notes": "Nintendo Switch is supported by the system catalogue. Select and validate the current upstream emulator, macOS/Windows/Linux builds, CLI behavior, and GPL source-compliance plan before packaging or enabling this backend. Required console files remain user-provided."
+    }
+  ]
+}
